@@ -6,6 +6,19 @@ PocketLedger is a free, offline Android app for personal budgeting and shared ex
 
 Requires Android 8.0 (API 26) or newer. No subscription, sign-in, bank connection, or money-transfer service is involved. This repository contains downloads and documentation; the app's source code is maintained privately.
 
+## UI preview
+
+Screenshots from v1.1.0 on Android, using fictional demonstration records. New installations start empty.
+
+<a href="screenshots/v1.1.0/dashboard.png"><img src="screenshots/v1.1.0/dashboard.png" alt="Dashboard" width="240"></a>
+<a href="screenshots/v1.1.0/expenses.png"><img src="screenshots/v1.1.0/expenses.png" alt="Expenses" width="240"></a>
+<a href="screenshots/v1.1.0/expense-form.png"><img src="screenshots/v1.1.0/expense-form.png" alt="Expense editor" width="240"></a>
+<a href="screenshots/v1.1.0/people.png"><img src="screenshots/v1.1.0/people.png" alt="People" width="240"></a>
+<a href="screenshots/v1.1.0/groups.png"><img src="screenshots/v1.1.0/groups.png" alt="Groups" width="240"></a>
+<a href="screenshots/v1.1.0/budgets.png"><img src="screenshots/v1.1.0/budgets.png" alt="Budgets" width="240"></a>
+
+[All nine screenshots](screenshots/v1.1.0), including expense details, split preview, and backup/export.
+
 ## Install
 
 1. Download `PocketLedger.apk` from the latest release on this repository.
@@ -16,6 +29,8 @@ Requires Android 8.0 (API 26) or newer. No subscription, sign-in, bank connectio
 No GitHub account is needed to download the public APK. Installation prompts can differ by Android version and manufacturer. You do not need to root the phone or disable Play Protect.
 
 ## Features
+
+Version 1.1.0 refreshes the interface with a four-card dashboard, compact lists, dedicated backup/settings pages, and full-screen forms with a fixed Save button.
 
 - Personal and shared expenses with equal, exact-amount and percentage splits.
 - Contacts, groups, net balances and full or partial repayment records.
@@ -30,13 +45,13 @@ Recording a repayment only updates the ledger; the app does not transfer money. 
 
 Install a newer production APK over your existing production installation without uninstalling the app. Future versions will use the same signing identity and increasing version codes. Updates are manual; check the latest-release link for new versions.
 
-Export regular JSON backups from **More → Export JSON backup**. Keep backups outside app-private storage and retain a second copy. Uninstalling the app or clearing its storage deletes the local ledger. The app does not provide cloud recovery.
+Export regular JSON backups from **More → Backup & export → Export JSON backup**. Keep backups outside app-private storage and retain a second copy. Uninstalling the app or clearing its storage deletes the local ledger. The app does not provide cloud recovery.
 
 ### Switching from an earlier debug APK
 
 The old debug build and this production release have different signing keys, so Android cannot install the release directly over the debug build.
 
-Before uninstalling the debug build, export a JSON backup, open it to check that it contains your expected records, and keep another copy. Save it in Downloads, an external drive, or another location retained after uninstalling. Then manually uninstall the debug app, install this release, and use **More → Restore JSON backup**. Verify your restored balances and records before deleting any backup copies. No script in this public repository uninstalls your debug app.
+Before uninstalling the debug build, export a JSON backup, open it to check that it contains your expected records, and keep another copy. Save it in Downloads, an external drive, or another location retained after uninstalling. Then manually uninstall the debug app, install this release, and use **More → Backup & export → Restore JSON backup**. Verify your restored balances and records before deleting any backup copies. No script in this public repository uninstalls your debug app.
 
 ## Privacy
 
