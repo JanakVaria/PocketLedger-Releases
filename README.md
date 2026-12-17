@@ -28,6 +28,13 @@ Screenshots from v1.1.0 on Android, using fictional demonstration records. New i
 
 No GitHub account is needed to download the public APK. Installation prompts can differ by Android version and manufacturer. You do not need to root the phone or disable Play Protect.
 
+## Expense details in v1.2.1
+
+Expense details now has a compact overview and searchable participant cards with prominent names, amounts and payment status. Contributions covered includes the payer's own share immediately. Unpaid cards come first, partial payments next, and paid cards last. Repayment save/cancel returns to refreshed details with your search preserved. No data or backup migration is required.
+
+<a href="screenshots/v1.2.1/overview.png"><img src="screenshots/v1.2.1/overview.png" alt="Expense overview with fictional records" width="240"></a>
+<a href="screenshots/v1.2.1/participant.png"><img src="screenshots/v1.2.1/participant.png" alt="Searchable participant payment card" width="240"></a>
+
 ## Expense repayments in v1.2.0
 
 Choose From and To in Record repayment, select the expenses being paid, adjust partial amounts, and use **Use selected total** or enter the actual amount. Any remainder stays general. Expense details show explicitly allocated paid/remaining amounts and let you start a repayment. Older payments stay unallocated until edited; general payments still affect net balances.
