@@ -28,6 +28,14 @@ Screenshots from v1.1.0 on Android, using fictional demonstration records. New i
 
 No GitHub account is needed to download the public APK. Installation prompts can differ by Android version and manufacturer. You do not need to root the phone or disable Play Protect.
 
+## Expense repayments in v1.2.0
+
+Choose From and To in Record repayment, select the expenses being paid, adjust partial amounts, and use **Use selected total** or enter the actual amount. Any remainder stays general. Expense details show explicitly allocated paid/remaining amounts and let you start a repayment. Older payments stay unallocated until edited; general payments still affect net balances.
+
+New backups use format 2. This version accepts formats 1 and 2; older versions cannot restore format 2 backups. Export JSON before updating and install over the existing production app to retain records.
+
+<a href="screenshots/v1.2.0/expense-payments.png"><img src="screenshots/v1.2.0/expense-payments.png" alt="Expense paid and remaining contributions, fictional records" width="240"></a>
+
 ## Features
 
 Version 1.1.0 refreshes the interface with a four-card dashboard, compact lists, dedicated backup/settings pages, and full-screen forms with a fixed Save button.
