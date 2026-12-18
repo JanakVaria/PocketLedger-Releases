@@ -19,6 +19,10 @@ Screenshots from v1.1.0 on Android, using fictional demonstration records. New i
 
 [All nine screenshots](screenshots/v1.1.0), including expense details, split preview, and backup/export.
 
+## App updates in v1.3.0
+
+Install v1.3.0 manually once to enable future updates. More → App Updates offers daily checks, manual checks, reminders, skipped versions and optional notifications. Only public GitHub metadata/APKs are requested; financial data stays local. Android confirms installation.
+
 ## Install
 
 1. Download `PocketLedger.apk` from the latest release on this repository.
@@ -70,7 +74,7 @@ Before uninstalling the debug build, export a JSON backup, open it to check that
 
 ## Privacy
 
-PocketLedger stores the people, groups, expenses, repayments, notes and budgets you enter in local app storage. It has no sign-in, analytics, advertising, external server, or internet permission. It does not read your phone's address book. Android system cloud backups and device-transfer backups are disabled for the app.
+PocketLedger stores the people, groups, expenses, repayments, notes and budgets you enter in local app storage. It has no sign-in, analytics, advertising, external server, or ledger server. The updater uses internet permission solely for public GitHub release checks and downloads; GitHub receives normal connection metadata such as IP address. It does not read your phone's address book. Android system cloud backups and device-transfer backups are disabled for the app.
 
 Exports and backups contain the records you entered. They are written only when you choose to export, to the location/provider you select in Android's file picker; that provider may be a cloud service if you select one. Keep those files private. Visiting GitHub or downloading an APK is subject to GitHub's own privacy policy.
 
